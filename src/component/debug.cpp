@@ -587,11 +587,6 @@ namespace debug
 
                 printf(debug::get_call_stack().data());
             });
-
-            gsc::function::add("getcallstack", []
-            {
-                return debug::get_call_stack();
-            });
         }
     };
 }
